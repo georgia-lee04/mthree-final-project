@@ -1,0 +1,24 @@
+:root {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(-20deg, #2b5876 0%, #4e4376 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed; /* Optional: makes it stay in place on scroll */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* background-color: rgb(61, 61, 173); */

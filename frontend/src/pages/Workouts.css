@@ -1,0 +1,112 @@
+.all-workouts-h1 {
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  font-weight: 300;
+}
+
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.individual-workout-link {
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(21, 21, 67);
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 200ms ease-in-out;
+}
+
+.individual-workout-link:hover {
+  cursor: pointer;
+  background-color: rgb(37, 37, 105);
+  transform: scale(1.05);
+}
+
+.add-workout-link {
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(4, 68, 32);
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 200ms ease-in-out;
+  margin: 20px 0;
+}
+
+.add-workout-link:hover {
+  cursor: pointer;
+  background-color: rgb(26, 134, 73);
+  transform: scale(1.05);
+}
+
+.home {
+  padding: 10px 20px;
+  background-color: rgb(21, 21, 67);
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: none;
+  margin-right: -900px;
+  transition: all 200ms ease-in-out;
+}
+
+.home:hover {
+  cursor: pointer;
+  background-color: rgb(37, 37, 105);
+  transform: scale(1.05);
+}
+
+.delete-button {
+  padding: 10px 20px;
+  background-color: rgb(116, 6, 6);
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: none;
+
+  transition: all 200ms ease-in-out;
+}
+
+.delete-button:hover {
+  cursor: pointer;
+  background-color: rgb(166, 13, 13);
+  transform: scale(1.05);
+}
+
+.edit-button {
+  padding: 10px 20px;
+  background-color: rgb(21, 21, 67);
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: none;
+  margin-left: 20px;
+  transition: all 200ms ease-in-out;
+}
+
+.edit-button:hover {
+  cursor: pointer;
+  background-color: rgb(37, 37, 105);
+  transform: scale(1.05);
+}
